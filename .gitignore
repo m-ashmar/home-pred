@@ -1,0 +1,27 @@
+# OS and IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Data and outputs
+train.csv
+test.csv
+sample_submission.csv
+submission.csv
+submission_*.csv
+*.parquet
+*.feather
+*.pkl
+
+# Plots and notebooks
+figures/
+*.png
+*.ipynb
+
+
